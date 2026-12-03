@@ -1,7 +1,4 @@
-- Generally for every problem, i had multiple solutions. 
-- So i have made manual notes for each solution and documented them in Notes.md.
-- This Notes.md file is present in every problem folder.
-- Below are some notation that are useful for writing math in markdown files.
+## Below are some notation that are useful for writing math in markdown files
 
   | **Operation** | **GitHub Markdown / LaTeX** | **Visualization** |
   |---|---|---|
